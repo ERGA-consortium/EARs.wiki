@@ -1,4 +1,9 @@
 .
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/generating_EAR.png)
+
+.
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/reviewing_workflow.png)
+
 
 ### Which results are needed for the EAR?
 - [Genomescope](https://github.com/tbenavi1/genomescope2.0) (mandatory) and [Smudgeplot](https://github.com/KamilSJaron/smudgeplot) (optional, but recommended) from your WGS accurate reads.
@@ -11,7 +16,3 @@
 
 ### Creating an EAR
 .
-
-![](https://github.com/ERGA-consortium/EARs/blob/main/misc/generating_EAR.png)
-
-![](https://github.com/ERGA-consortium/EARs/blob/main/misc/reviewing_workflow.png)
