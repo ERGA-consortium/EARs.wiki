@@ -27,7 +27,7 @@ If N50 is "chromosomal scale", then the log10 value is replaced by a **C**.
 
 <br />
 
-### EBP assembly standards
+### Standards for different scenarios
 Minimum requirements are different depending on sample characteristics (sufficient tissue for DNA extraction) and genomic size (chromosomal N50 < 1 Mbp). The following table summarises the proposed metric values in each case:
 
 <br />
@@ -37,4 +37,5 @@ Minimum requirements are different depending on sample characteristics (sufficie
 
 <br />
 
-**Important!** Sometimes, not all the metrics can be met (e.g., low BUSCO score due to a taxonomic group not being well represented).
+### Further notes:
+Sometimes, not all the metrics can be met (e.g., low BUSCO score due to a taxonomic group not being well represented).
