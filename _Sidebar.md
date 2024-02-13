@@ -8,3 +8,4 @@
 - [The reviewing method](https://github.com/ERGA-consortium/EARs/wiki/Assembly-reviewing-method-using-EAR)
   - [Results needed](https://github.com/ERGA-consortium/EARs/wiki/Assembly-reviewing-method-using-EAR#which-results-are-needed-for-the-ear)
   - [Create an EAR](https://github.com/ERGA-consortium/EARs/wiki/Assembly-reviewing-method-using-EAR#creating-an-ear)
+- [For Reviewers](https://github.com/ERGA-consortium/EARs/wiki/Reviewers-section)
