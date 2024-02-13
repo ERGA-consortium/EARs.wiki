@@ -23,7 +23,7 @@ Please have a look at the [EBP Report on Assembly Standards](https://www.earthbi
 Contiguity and Correctness metrics can be summarised with the EBP quality format: log10(Cont N50).log10(Scaf N50).Q(QV value)
 > log10(10,000)=4, log10(100,000)=5, log10(1,000,000)=6, log10(10,000,000)=7 ...
 
-If the log10(N50) is "chromosomal scale", then the value is replaced by a **C**
+If the log10(N50) is "chromosomal scale", then the value is replaced by a **C**.
 
 Minimum requirements are different depending on sample characteristics (sufficient tissue for DNA extraction) and genomic size (chromosomal N50 < 1 Mbp). The following table summarises the proposed metric values in each case:
 
@@ -31,3 +31,8 @@ Minimum requirements are different depending on sample characteristics (sufficie
 <br />
 
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/EBPv5.png)
+
+<br />
+
+### Important!
+Sometimes, not all the metrics can be met (e.g.: Low BUSCO score due to taxonomic group not being well represented).
