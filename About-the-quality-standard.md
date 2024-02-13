@@ -37,5 +37,5 @@ Minimum requirements are different depending on sample characteristics (sufficie
 
 <br />
 
-### Further notes:
+### Further notes
 Sometimes, not all the metrics can be met (e.g., low BUSCO score due to a taxonomic group not being well represented).
