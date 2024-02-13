@@ -20,8 +20,10 @@ Please have a look at the [EBP Report on Assembly Standards](https://www.earthbi
 
 <br />
 
-Contiguity and Correctness metrics can be summarised with the EBP quality format: `log10(Cont_N50).log10(Scaf_N50).Q(QV_value)`. If N50 is "chromosomal scale", then the log10 value is replaced by a **C**. 
+Contiguity and Correctness metrics can be summarised with the EBP quality format: `log10(Cont_N50).log10(Scaf_N50).Q(QV_value)` 
 > log10(10,000)=4, log10(100,000)=5, log10(1,000,000)=6, log10(10,000,000)=7 ...
+
+If N50 is "chromosomal scale", then the log10 value is replaced by a **C**.
 
 
 
