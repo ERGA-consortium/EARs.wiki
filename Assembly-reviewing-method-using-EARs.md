@@ -1,4 +1,7 @@
-.
+Using the quality control results of the final step of the assembly pipeline, the curation process, and the final curated assembly, the ERGA Assembly Report can be generated.
+
+<br />
+
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/generating_EAR.png)
 
 .
