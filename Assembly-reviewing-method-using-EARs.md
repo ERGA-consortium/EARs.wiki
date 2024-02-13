@@ -1,4 +1,4 @@
-Using the quality control results of the final step of the assembly pipeline, the curation process, and the final curated assembly, the ERGA Assembly Report pdf can be generated.
+**Using the quality control results of the final step of the assembly pipeline, the curation process, and the final curated assembly, the ERGA Assembly Report pdf can be generated.**
 
 <br />
 
@@ -6,11 +6,13 @@ Using the quality control results of the final step of the assembly pipeline, th
 
 <br />
 
-The pdf must be uploaded to the ERGA GitHub repo via a Pull Request to start the review process.
+**The pdf must be uploaded to the ERGA GitHub repo via a Pull Request to start the review process.**
 
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/reviewing_workflow.png)
 
 <br />
+
+***
 
 ### Which results are needed for generating the EAR?
 - [Genomescope](https://github.com/tbenavi1/genomescope2.0) (mandatory) and [Smudgeplot](https://github.com/KamilSJaron/smudgeplot) (optional, but recommended) from your WGS accurate reads.
