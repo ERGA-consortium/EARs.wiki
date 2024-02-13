@@ -1,6 +1,6 @@
 .
 
-### Which are needed for the EAR?
+### Which results are needed for the EAR?
 .
 
 ### Creating an EAR
