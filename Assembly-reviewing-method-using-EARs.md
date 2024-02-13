@@ -1,14 +1,18 @@
-Using the quality control results of the final step of the assembly pipeline, the curation process, and the final curated assembly, the ERGA Assembly Report can be generated.
+Using the quality control results of the final step of the assembly pipeline, the curation process, and the final curated assembly, the ERGA Assembly Report pdf can be generated.
 
 <br />
 
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/generating_EAR.png)
 
-.
+<br />
+
+The pdf must be uploaded to the ERGA GitHub repo via a Pull Request to start the review process.
+
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/reviewing_workflow.png)
 
+<br />
 
-### Which results are needed for the EAR?
+### Which results are needed for generating the EAR?
 - [Genomescope](https://github.com/tbenavi1/genomescope2.0) (mandatory) and [Smudgeplot](https://github.com/KamilSJaron/smudgeplot) (optional, but recommended) from your WGS accurate reads.
 - [gfastats](https://github.com/vgl-hub/gfastats), [Merqury](https://github.com/marbl/merqury) and [BUSCO](https://gitlab.com/ezlab/busco) results for **complete** -pseudo-haplotypes (i.e., Hap1, Pri, collapsed, and also Hap2 if available) of the final **pre** and **post**-curation assembly steps.
 - HiC contact maps for final **post**-curation -pseudo-haplotype(s) ([Pretext](https://github.com/wtsi-hpag/PretextMap) or [HiGlass](https://github.com/higlass/higlass)): a PNG snapshot and a link for the .pretext or .mcool files uploaded to the cloud (e.g., Nextcloud, Genomeark, etc).
