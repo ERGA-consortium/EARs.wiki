@@ -25,7 +25,7 @@ Contiguity and Correctness metrics can be summarised with the EBP quality format
 
 If the log10(N50) is "chromosomal scale", then the value is replaced by a **C**
 
-Minimum requirements are different depending on sample characteristics and genomic size. The following table summarises the proposed metric values in each case:
+Minimum requirements are different depending on sample characteristics (sufficient tissue for DNA extraction) and genomic size (chromosomal N50 < 1 Mbp). The following table summarises the proposed metric values in each case:
 
 <br />
 <br />
