@@ -7,7 +7,7 @@
 - [The EAR pdf](https://github.com/ERGA-consortium/EARs/wiki/Structure-of-the-EAR-pdf)
 - [The reviewing method](https://github.com/ERGA-consortium/EARs/wiki/Assembly-reviewing-method-using-EARs)
   - [Results needed](https://github.com/ERGA-consortium/EARs/wiki/Assembly-reviewing-method-using-EARs#which-results-are-needed-for-generating-the-ear)  
-- [Generate an EAR](https://github.com/ERGA-consortium/EARs/wiki/Generate-an-EAR)
+- [Creating your EAR](https://github.com/ERGA-consortium/EARs/wiki/Creating-your-EAR)
   - [Option A](https://github.com/ERGA-consortium/EARs/wiki/Generate-an-EAR#option-a-with-all-the-results-finished-complete-the-yaml-file-and-run-the-script-to-get-the-pdf)
   - [Option B](https://github.com/ERGA-consortium/EARs/wiki/Generate-an-EAR#option-b-run-most-of-the-analysis-in-snakemake-to-produce-a-filled-yaml-and-run-the-script-to-get-the-pdf)
   - [Option C](https://github.com/ERGA-consortium/EARs/wiki/Generate-an-EAR#option-c-run-the-analysis-in-galaxy-and-obtain-the-pdf)
