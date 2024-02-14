@@ -23,6 +23,3 @@
 - Notes (text) you have taken about the decontamination process, presence of plastids or symbionts, sample characteristics and quality, the curation process, observed haploid number, sex, etc.
 - Data coverage
 - Tools employed for assembly and curation, with version and key parameters used (optional, but recommended)
-
-### Creating an EAR
-.
