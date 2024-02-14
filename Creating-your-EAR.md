@@ -1,5 +1,7 @@
 We propose three options to produce the EAR:
 
+<br />
+
 ### Option A: With all the results finished, complete the YAML file and run the script to get the pdf
 
 If you have the required results, you can complete the YAML file (take a look at [EAR_basic_template.yaml](EAR_basic_template.yaml) and [mEleMax1.2_EAR.yaml](example/mEleMax1.2_EAR.yaml) files) and run the `make_EAR.py` script. We recommend installing the provided conda environment to handle the program's requirements easily.
@@ -18,6 +20,7 @@ conda env create -f EAR_env.yml
 python make_EAR.py mySpecies_EAR.yaml
 ```
 
+<br />
 
 ### Option B: Run most of the analysis in Snakemake to produce a filled YAML, and run the script to get the pdf
 
@@ -25,6 +28,8 @@ python make_EAR.py mySpecies_EAR.yaml
 ```bash
 nohup snakemake --profile SUBMIT_CONFIG/slurm/ --config EAR=True &
 ```  
+
+<br />
 
 ### Option C: Run the analysis in Galaxy and obtain the pdf
 
