@@ -45,7 +45,7 @@ A template should appear in the **Pull Request description** for you to **comple
 <br />
 
 
-**When the Pull Request is placed, the reviewing process starts.**
+**When the Pull Request is placed, the reviewing process starts. A reviewer will be assigned, and all the communications will happen inside the same Pull Request chat.**
 
 <br />
 
