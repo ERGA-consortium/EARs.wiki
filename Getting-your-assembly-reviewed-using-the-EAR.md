@@ -22,7 +22,7 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 <br />
 <br />
 
-**Upload** the folders with the EAR pdf into the _Assembly_Reports_ folder of `YOUR_ID/EARs` repo (the result will be, e.g., _Assembly_Reports/Caretta_caretta/rCarCar2/rCarCar2_EAR.pdf_).
+**Upload** the folders with the EAR pdf **into the _Assembly_Reports_** folder of `YOUR_ID/EARs` repo (the result will be, e.g., _Assembly_Reports/Caretta_caretta/rCarCar2/rCarCar2_EAR.pdf_).
 
 **Commit** the changes to a **new branch** specific to this species EAR (e.g., myToLID_EAR_branch. See example below).
 
