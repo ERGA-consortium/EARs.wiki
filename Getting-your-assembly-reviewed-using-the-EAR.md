@@ -27,7 +27,7 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 <br />
 
 ### 4.
-**Upload** the folders with the EAR pdf **into the _Assembly_Reports_** folder of `YOUR_ID/EARs` repo (the result will be, e.g., _Assembly_Reports/Caretta_caretta/rCarCar2/rCarCar2_EAR.pdf_).
+**Upload** the folders with the EAR pdf **into** the **_Assembly_Reports_** folder of `YOUR_ID/EARs` repo (the result will be, e.g., _Assembly_Reports/Caretta_caretta/rCarCar2/rCarCar2_EAR.pdf_).
 
 **Commit** the changes to a **new branch** specific to this species EAR (e.g., myToLID_EAR_branch. See example below).
 
@@ -58,4 +58,4 @@ A template should appear in the **Pull Request description** for you to **comple
 
 <br />
 
-:x: **If the reviewer thinks something should be clarified, addressed or corrected, it will be requested through the communication channel open during the pull request.**
+:x: **If the reviewer thinks something should be clarified, addressed or corrected, it will be requested through the communication channel open during the Pull Request.**
