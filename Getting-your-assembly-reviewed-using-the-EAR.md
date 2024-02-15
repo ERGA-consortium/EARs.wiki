@@ -14,7 +14,7 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 <br />
 <br />
 
-**Prepare** a folder and subfolder with your species name and ToLID, respectively, to place your EAR pdf, i.e., **Species_name/ToLID/ToLID_EAR.pdf**
+**Prepare** a folder and subfolder with your species name and ToLID, respectively, to place your EAR pdf, i.e., _**Species_name/ToLID/ToLID_EAR.pdf**_
 
 <img src="misc/" width="60%"/>
 
