@@ -3,7 +3,7 @@
 <br />
 
 ### 1.
-** **Fork** the `ERGA-consortium/EARs` repo (only the main branch is necessary)
+**Fork** the `ERGA-consortium/EARs` repo (only the main branch is necessary)
 
 <img src="misc/" width="60%"/>
 
