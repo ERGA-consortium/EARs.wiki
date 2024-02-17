@@ -54,8 +54,8 @@ A template should appear in the **Pull Request description** for you to **comple
 <br />
 <br />
 
-:white_check_mark: **If everything looks good, the assembly will be approved to continue uploading to ENA under the ERGA project umbrella, and the EAR will be part of the stable ERGA repository of reports.**
+:white_check_mark: **If everything looks good, the assembly will be approved to be uploaded to ENA under the ERGA project umbrella, and the EAR will now be part of the stable ERGA repository of assembly reports.**
 
 <br />
 
-:x: **If the reviewer thinks something should be clarified, addressed or corrected, it will be requested through the communication channel open during the Pull Request.**
+:x: **If the reviewer thinks something should be clarified, addressed or corrected, it will be requested through the communication channel opened during the Pull Request. Notice that, unless it is explicitly required, **another Pull Request should NOT be opened to update the PDF**. Any updates on the PDF should be done in the `repo: YOUR/EARs | branch: myToLID_EAR_branch`, and they will be automatically translated to the current Pull Request.**
