@@ -52,10 +52,11 @@ A template should appear in the **Pull Request description** for you to **comple
 **When the Pull Request is placed, the reviewing process starts. A reviewer will be assigned, and all the communications will happen inside the same Pull Request chat.**
 
 <br />
+
+
+### Outcome
+:white_check_mark: If everything looks good, the assembly will be approved to be [uploaded to ENA](https://github.com/ERGA-consortium/ERGA-submission) under the ERGA project umbrella, and the EAR will now be part of the stable ERGA repository of assembly reports.
+
 <br />
 
-:white_check_mark: **If everything looks good, the assembly will be approved to be [uploaded to ENA](https://github.com/ERGA-consortium/ERGA-submission) under the ERGA project umbrella, and the EAR will now be part of the stable ERGA repository of assembly reports.**
-
-<br />
-
-:x: **If the reviewer thinks something should be clarified, addressed or corrected, it will be requested through the communication channel opened during the Pull Request. Notice that, unless it is explicitly required, **another Pull Request should NOT be opened to update the PDF**. Any updates on the PDF should be done in the `repo: YOUR/EARs | branch: myToLID_EAR_branch`, and they will be automatically translated to the current Pull Request.**
+:x: If the reviewer thinks something should be clarified, addressed or corrected, it will be requested through the communication channel opened during the Pull Request. Notice that, unless it is explicitly required, **another Pull Request should NOT be opened to update the PDF**. Any updates on the PDF should be done in the `repo: YOUR/EARs | branch: myToLID_EAR_branch`, and they will be automatically translated to the current Pull Request.
