@@ -12,4 +12,5 @@
   - [Option B](https://github.com/ERGA-consortium/EARs/wiki/Creating-your-EAR#option-b-run-most-of-the-analysis-in-snakemake-to-produce-a-filled-yaml-and-run-the-script-to-get-the-pdf)
   - [Option C](https://github.com/ERGA-consortium/EARs/wiki/Creating-your-EAR#option-c-run-the-analysis-in-galaxy-and-obtain-the-pdf)
 - [Getting your assembly reviewed](https://github.com/ERGA-consortium/EARs/wiki/Getting-your-assembly-reviewed-using-the-EAR)
+  - [Outcome](https://github.com/ERGA-consortium/EARs/wiki/Getting-your-assembly-reviewed-using-the-EAR#outcome)
 - [For Reviewers](https://github.com/ERGA-consortium/EARs/wiki/Reviewers-section)
