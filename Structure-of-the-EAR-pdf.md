@@ -1,4 +1,4 @@
-Here, exemplified in an extremely fabricated way to show every possible alert, all the sections of the PDF report for a HiC-phased genome assembly counting two (pseudo)haplotypes are shown in detail.
+**Here, exemplified in an extremely fabricated way to show every possible alert, all the sections of the PDF report for a HiC-phased genome assembly counting two (pseudo)haplotypes are shown in detail.**
 
 <br />
 
