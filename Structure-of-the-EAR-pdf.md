@@ -25,3 +25,27 @@
 ***
 
 <br />
+
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/Example_pdf_wiki_3.png)
+
+.
+
+***
+
+<br />
+
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/Example_pdf_wiki_4.png)
+
+.
+
+***
+
+<br />
+
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/Example_pdf_wiki_5.png)
+
+.
+
+***
+
+<br />
