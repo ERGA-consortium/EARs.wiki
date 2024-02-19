@@ -55,7 +55,8 @@
 
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/Example_pdf_wiki_6.png)
 
-.
+**K.** Post-curation contamination screening section. If there is more than one curated haplotype, more than one PNG blobplot will appear.
+
 
 ***
 
@@ -63,4 +64,10 @@
 
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/Example_pdf_wiki_7.png)
 
-.
+**L.** Table showing data coverage based on the values manually provided in the YAML file.
+
+**M.** Tree-like diagram of the assembly pipeline based on the values (name of the tool, version and important parameters to consider) manually provided in the YAML file.
+
+**N.** Tree-like diagram of the curation pipeline based on the values (name of the tool, version and important parameters to consider) manually provided in the YAML file.
+
+**O.** End section of the report. Submitter name and affiliation are manually provided in the YAML file. Date and time of the document's creation are shown.
