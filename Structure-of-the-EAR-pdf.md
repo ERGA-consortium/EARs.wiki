@@ -52,3 +52,15 @@
 ***
 
 <br />
+
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/Example_pdf_wiki_6.png)
+
+.
+
+***
+
+<br />
+
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/Example_pdf_wiki_7.png)
+
+.
