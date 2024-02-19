@@ -1,4 +1,4 @@
-We propose three options to produce the EAR:
+**We propose three options to produce the EAR:**
 
 <br />
 
