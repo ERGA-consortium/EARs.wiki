@@ -102,3 +102,10 @@ To write a message, e.g., asking for clarification, click `Review changes` and s
 
 CAPTION
 <br />
+
+Once you have approved the EAR, the assignee will check that there are no issues to merge the PR, and will also give the approval.
+
+CAPTION
+<br />
+
+When the PR is merged, a new row with your name, the EAR's species name and the PR link will be added to the reviews list, a review will be added to your total count, and your state will be changed to `Not Busy`.
