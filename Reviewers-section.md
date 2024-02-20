@@ -62,50 +62,92 @@ All the curation notes are manually provided. They should provide insight to hel
 ### The Pull Request space during reviewing
 
 After finishing the curation, the researcher will produce the EAR pdf and open a Pull Request (PR) in the `ERGA-consortium/EARs` repo to get the assembly reviewed.
- 
+
+## 1. 
 When the PR is open, a tag is assigned to it based on the ERGA project, and one assignee is appointed. The task of the assignee is to supervise the process.
 
-CAPTION
 <br />
 
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/rev_wiki_01.png)
+
+<br />
+
+## 2.
 If the PR is correct (required folder structure, one species per PR, etc), the assignee will assign himself as a reviewer of the overall process.
 
-CAPTION
 <br />
 
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/rev_wiki_02.png)
+
+<br />
+
+## 3.
 At this moment, you will be asked if you agree to be _the_ reviewer of the EAR on this particular PR.
 
-CAPTION
 <br />
 
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/rev_wiki_03.png)
+
+<br />
+
+## 4.
 Once you accept the request (you can also reject it), you will be formally assigned as reviewer (your GitHub user will appear on the list of reviewers for the PR in the top right of the webpage). Here, your review process starts.
 
-CAPTION
 <br />
 
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/rev_wiki_04.png)
+
+<br />
+
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/rev_wiki_05.png)
+
+<br />
+
+## 5.
 To start, click on `Add your review`
 
-CAPTION
 <br />
 
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/rev_wiki_06.png)
+
+<br />
+
+## 6.
 To find EAR pdf, click the three dots `...` and select `View file`
 
-CAPTION
 <br />
 
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/rev_wiki_07.png)
+
+<br />
+
+## 7.
 You can inspect the PDF from the browser, but to access the link with the HiC contact map, you will need to download it (the hyperlink is not accessible from within GitHub's PDF viewer).
 
-CAPTION
 <br />
+
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/rev_wiki_08.png)
+
+<br />
+
+## 8.
 
 To write a message, e.g., asking for clarification, click `Review changes` and select the `Comment` type. If you would like to request a correction on the EAR.pdf, leave a message selecting the `Request changes` type. To leave a comment and approve the Assembly, select the `Approve` option.
 
-CAPTION
 <br />
 
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/rev_wiki_09.png)
+
+<br />
+
+## 9.
 Once you have approved the EAR, the assignee will check that there are no issues to merge the PR, and will also give the approval.
 
-CAPTION
 <br />
 
+[CAPTION]
+
+<br />
+
+## 10.
 When the PR is merged, a new row with your name, the EAR's species name and the PR link will be added to the reviews list, a review will be added to your total count, and your state will be changed to `Not Busy`.
