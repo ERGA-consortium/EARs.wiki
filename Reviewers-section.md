@@ -91,7 +91,7 @@ At this moment, you will be asked if you agree to be _the_ reviewer of the EAR o
 <br />
 
 ## 4.
-Once you accept the request (you can also reject it), you will be formally assigned as reviewer (your GitHub user will appear on the list of reviewers for the PR in the top right of the webpage). Here, your review process starts.
+Once you accept the request (you can also reject it), you will be formally assigned as reviewer (your GitHub user will appear on the list of reviewers for the PR on the top right of the webpage). Here, your review process starts.
 
 <br />
 
@@ -113,7 +113,7 @@ To start, click on `Add your review`
 <br />
 
 ## 6.
-To find EAR pdf, click the three dots `...` and select `View file`
+To find the EAR pdf, click the three dots `...` and select `View file`
 
 <br />
 
