@@ -132,7 +132,7 @@ You can inspect the PDF from the browser, but to access the link with the HiC co
 
 ## 8.
 
-To write a message, e.g., asking for clarification, click `Review changes` and select the `Comment` type. If you would like to request a correction on the EAR.pdf, leave a message selecting the `Request changes` type. To leave a comment and approve the Assembly, select the `Approve` option.
+To write a message, e.g., asking for clarification, click `Review changes` and select the `Comment` type. You can write all the comments that you deem necessary. If you would like to request a correction on the EAR.pdf, leave a message selecting the `Request changes` type. You can request all the changes that you deem necessary. To approve the Assembly and leave a comment about it, select the `Approve` option.
 
 <br />
 
