@@ -55,7 +55,7 @@ A template should appear in the **Pull Request description** for you to **comple
 
 
 ### Outcome
-:white_check_mark: If everything looks good, the assembly will be approved to be [uploaded to ENA](https://github.com/ERGA-consortium/ERGA-submission) under the ERGA project umbrella, and the EAR will now be part of the stable ERGA repository of assembly reports.
+:white_check_mark: If everything looks good, the assembly will be approved to be [uploaded to ENA](https://github.com/ERGA-consortium/ERGA-submission) under the ERGA project umbrella, and the EAR will now be part of the stable ERGA repository of assembly reports. Like in every other working space, we follow the [ERGA Code of Conduct](https://www.erga-biodiversity.eu/_files/ugd/e31d74_5ce6c6aba0314a1da8f6d1cb17a078a7.pdf?index=true) during the reviewing process.
 
 <br />
 
