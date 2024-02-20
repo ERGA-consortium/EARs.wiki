@@ -14,7 +14,7 @@
 
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/Example_pdf_wiki_2.png)
 
-**C.** Summary table with genome traits showing expected/observed values. Haploid size Expected is obtained from Genomescope2 result while the Observed is the total assembly size (if more than one haplotype is available, the value corresponds to the largest Total bp). Expected haploid number is obtained from GoaT with its source while the Observed is derived from the Smudgeplot result (or Genomescope2, if the latter is unavailable). Expected Ploidy number is obtained from GoaT with its source, while the Observed is manually provided in the YAML file. The Expected sample sex is the one recorded for the sample, while the observed is the one found after the curation; both are manually provided in the YAML file.
+**C.** Summary table with genome traits showing expected/observed values. Haploid size Expected is obtained from Genomescope2 result while the Observed is the total assembly size (if more than one haplotype is available, the value corresponds to the largest Total bp). Expected haploid number is obtained from GoaT with its source while the Observed is manually provided in the YAML file. Expected Ploidy number is obtained from GoaT with its source, while the Observed is derived from the Smudgeplot result (or Genomescope2, if the latter is unavailable). The Expected sample sex is the one recorded for the sample, while the observed is the one found after the curation; both are manually provided in the YAML file.
 
 **D.** EBP quality metric calculated for available haplotypes.
 
