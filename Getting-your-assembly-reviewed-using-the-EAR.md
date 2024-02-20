@@ -39,7 +39,7 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 <br />
 
 ### 5.
-Create a **Pull Request from** `repo: YOUR/EARs | branch: myToLID_EAR_branch` **to** `repo: ERGA-consortium/EARs | branch: main`
+Create a **Pull Request from** `repo: YOUR_ID/EARs | branch: myToLID_EAR_branch` **to** `repo: ERGA-consortium/EARs | branch: main`
 
 A template should appear in the **Pull Request description** for you to **complete all the fields** (valid projects are ERGA-BGE, ERGA-Pilot and ERGA-Satellite).
 
@@ -59,4 +59,4 @@ A template should appear in the **Pull Request description** for you to **comple
 
 <br />
 
-:x: If the reviewer thinks something should be clarified, addressed or corrected, it will be requested through the communication channel opened during the Pull Request. Notice that, unless it is explicitly required, **another Pull Request should NOT be opened to update the PDF**. Any updates on the PDF should be done in the `repo: YOUR/EARs | branch: myToLID_EAR_branch`, and they will be automatically translated to the current Pull Request.
+:x: If the reviewer thinks something should be clarified, addressed or corrected, it will be requested through the communication channel opened during the Pull Request. Notice that, unless it is explicitly required, **another Pull Request should NOT be opened to update the PDF**. Any updates on the PDF should be done in the `repo: YOUR_ID/EARs | branch: myToLID_EAR_branch`, and they will be automatically translated to the current Pull Request.
