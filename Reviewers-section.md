@@ -27,19 +27,19 @@ In addition to what is explained in the [example structure of the EAR](https://g
 **Summary section:** The EBP metric is calculated as floor(log10(Contig N50)).floor(log10(Scaffold N50)).QV(floor(QV)) on each haplotype of the curated assembly. The reviewer will check if the N50 score corresponds to C when the case is required. The warnings are designed to bring the attention of the reviewer to that specific point. The reviewer should quickly double-check the warning in the corresponding section from which it is coming.
 
 The  following warnings will be automatically flagged based on expected/observed values:
-. Final assembly size has more than 20% difference from the obtained with Genoscope
-. Observed Haploid number is different to the one retrieved from GoaT
-. Ploidy number obtained from Smudgeplot (or Genomescope) is different to the one retrieved from GoaT
-. Observed sex is different from the recorded Sample sex
+- Final assembly size has more than 20% difference from the obtained with Genoscope
+- Observed Haploid number is different to the one retrieved from GoaT
+- Ploidy number obtained from Smudgeplot (or Genomescope) is different to the one retrieved from GoaT
+- Observed sex is different from the recorded Sample sex
 
 The  following warnings will be automatically flagged for each haplotype:
-. QV value is less than 40
-. Kmer completeness value is less than 90
-. BUSCO single copy value is less than 90
-. BUSCO duplicated value is more than 5
-. There is more than 3% loss in the size of the curated assembly in comparison with the pre-curation
-. More than 1000 gaps/Gbp
-. 90% of the assembly is not in chromosomes, inferred by comparing Scaffold L90 and the observed haploid number
+- QV value is less than 40
+- Kmer completeness value is less than 90
+- BUSCO single copy value is less than 90
+- BUSCO duplicated value is more than 5
+- There is more than 3% loss in the size of the curated assembly in comparison with the pre-curation
+- More than 1000 gaps/Gbp
+- 90% of the assembly is not in chromosomes, inferred by comparing Scaffold L90 and the observed haploid number
 
 All the curation notes are manually provided. They should provide insight to help understand the assembly process.
 
