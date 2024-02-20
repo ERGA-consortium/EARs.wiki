@@ -35,8 +35,8 @@ The  following warnings will be automatically flagged based on expected/observed
 The  following warnings will be automatically flagged for each haplotype:
 - QV value is less than 40
 - Kmer completeness value is less than 90
-- BUSCO single copy value is less than 90
-- BUSCO duplicated value is more than 5
+- BUSCO single copy value is less than 90%
+- BUSCO duplicated value is more than 5%
 - There is more than 3% loss in the size of the curated assembly in comparison with the pre-curation
 - More than 1000 gaps/Gbp
 - 90% of the assembly is not in chromosomes, inferred by comparing Scaffold L90 and the observed haploid number
