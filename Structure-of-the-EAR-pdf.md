@@ -4,7 +4,7 @@
 
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/Example_pdf_wiki_1.png)
 
-**A.** Header section. The version of the script to generate the document is shown. Currently, only one tag is in use. Valid tags are: ERGA-BGE, ERGA-Pilot, and ERGA-Satellite.
+**A.** Header section. The version of the script to generate the document is shown. Currently, only one tag is in use. Valid tags are: `ERGA-BGE`, `ERGA-Pilot`, and `ERGA-Satellite`.
 
 **B.** Table showing Species' information. Class and Order are retrieved from GoaT based on the species name manually provided in the YAML file.
 
