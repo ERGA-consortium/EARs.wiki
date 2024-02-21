@@ -45,8 +45,8 @@ All the curation notes are manually provided. They should provide insight to hel
 
  **Quality metrics table:** The values are obtained from gfastats, Merqury and BUSCO. The epigraph below the table shows the BUSCO version and lineage used for all the assemblies. A warning will be printed if there are inconsistencies across versions or lineages.
  
-**HiC contact maps section:** Shows PNG snapshots of the post-curation assembly and provides a link to .pretext and/or .mcool files to properly load the map and swiftly check for issues. Important: HiC maps must be analysed by opening the .pretext/.mcool file through the link available in the PDF and walking the diagonal to spot issues. Please check the [Rapid Curation guide](https://gitlab.com/wtsi-grit/rapid-curation/-/blob/main/Interpreting_HiC_Maps_guide.pdf?ref_type=heads) if you need to refresh the interpretation of HiC contact maps.
- 
+**HiC contact maps section:** Shows PNG snapshots of the post-curation assembly and provides a link to .pretext and/or .mcool files to properly load the map and swiftly check for issues. Important: HiC maps must be analysed by opening the .pretext/.mcool file through the link available in the PDF and walking the diagonal to spot issues (unfortunately, the hyperlink is not accessible from within GitHub's PDF viewer, so you must download it). Please check the [Rapid Curation guide](https://gitlab.com/wtsi-grit/rapid-curation/-/blob/main/Interpreting_HiC_Maps_guide.pdf?ref_type=heads) if you need to refresh the interpretation of HiC contact maps.
+
 **Kmer spectra section:** Merqury Kmer plots are not automatically analysed. The reviewer should check them for signs of issues.
  
 **Contamination screening:** Blob plots are not automatically analysed to raise flags. The reviewer should check them for signs of issues, also taking into consideration the curation notes.
@@ -122,7 +122,7 @@ To find the EAR pdf, click the three dots `...` and select `View file`
 <br />
 
 ## 7.
-You can inspect the PDF from the browser, but to access the link with the HiC contact map, you will need to download it (the hyperlink is not accessible from within GitHub's PDF viewer).
+You can inspect the PDF from the browser, but to access the link with the HiC contact map, you must download it (unfortunately, the hyperlink is not accessible from within GitHub's PDF viewer).
 
 <br />
 
