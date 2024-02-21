@@ -145,7 +145,7 @@ Once you have approved the EAR, the assignee will check that there are no issues
 
 <br />
 
-[CAPTION]
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/rev_wiki_10.png)
 
 <br />
 
