@@ -4,7 +4,7 @@
 
 - **The reviewing process should not be time-consuming. We expect the assemblies reaching this point to be in good shape.**
 
-- **The bottom line is that if the assembly meets the EBP Assembly Standards (v5), considering the particularities of the case, it should be approved.**
+- **The bottom line is that if the assembly meets the EBP Assembly Standards (v5), considering the particularities of the case, and no errors are detected in the HiC contact map, it should be approved.**
 
 - **You can request all the clarifications, updates and corrections you deem necessary. Be kind and remember that, like in every other working space, we follow the [ERGA Code of Conduct](https://www.erga-biodiversity.eu/_files/ugd/e31d74_5ce6c6aba0314a1da8f6d1cb17a078a7.pdf?index=true) during the reviewing process.**
 
