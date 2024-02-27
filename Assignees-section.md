@@ -22,7 +22,8 @@ I will contact a reviewer ASAP.
 
 5. The **Bot** will call a reviewer to start the reviewing process. If all goes OK during the review, you will be called again to merge the PR when the review is over. The message from the Bot should be:
 ```
-Thanks @{Reviewer_GithubID} for doing the review. I will add a new reviewed species for you to the table when @{Assignee_GithubID} gives thumbs up and merges the PR ;)
+Thanks @{Reviewer_GithubID} for doing the review.
+I will add a new reviewed species for you to the table when @{Assignee_GithubID} gives a thumbs up and merges the PR ;)
 ```
 
 6. You (the **Assignee**) will receive a notification to go to the Pull Request because the Bot mentioned your GithubID. At that moment, you will **check that everything is OK in the process and will also approve by leaving a final message like**:
