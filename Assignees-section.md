@@ -1,4 +1,4 @@
-### Your task as an Assignee is to supervise the reviewing process, controlling that the steps are taken in the established way and providing moderation if needed. Be kind and remember that, like in every other working space, we follow the [ERGA Code of Conduct](https://www.erga-biodiversity.eu/_files/ugd/e31d74_5ce6c6aba0314a1da8f6d1cb17a078a7.pdf?index=true) during the reviewing process.
+### Your task as an Assignee is to supervise the reviewing process, controlling that the steps are taken in the established way and providing moderation if needed.
 
 The following is the order of events that should happen during the process:
 
@@ -35,4 +35,4 @@ Thanks all, merging now.
 7. After leaving the final message and having two approvals (the one from the reviewr and yours), **merge the PR to end the reviewing process.**
 
 
-**_Please remind that you are the responsable for the reviewing process of this species. Both the **researcher** and the reviewer will contact you (by dropping a message in the PR) for any issue._**
+**_Please remind that you are the responsable for the reviewing process of this species. Both the **researcher** and the reviewer will contact you (by dropping a message in the PR) for any issue._** Be kind and remember that, like in every other working space, we follow the [ERGA Code of Conduct](https://www.erga-biodiversity.eu/_files/ugd/e31d74_5ce6c6aba0314a1da8f6d1cb17a078a7.pdf?index=true) during the reviewing process.
