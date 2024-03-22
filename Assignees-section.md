@@ -17,7 +17,7 @@ I will contact a reviewer ASAP.
 - **check that the Assembly review request description looks ok (the four fields are correctly completed)**
 - **check that the folder structure looks ok: click the files changed tab to see the path. It should be** `Assembly_Reports/{Species_name}/{ToLID}/{ToLID}_EAR.pdf`
 - **check that there is only one file that the PR is trying to merge (one species per PR is the rule for being able to isolate one species/EAR per PR), and that the merge is to** `ERGA-consortium:main`
-- **Check that the PDF looks OK and that the link for the contact map file is reachable (you need to download the PDF for that, the link can't be accessed with GitHub's PDF viewer)**
+- **check that the PDF looks OK and that the link for the contact map file is reachable (you need to download the PDF for that, the link can't be accessed with GitHub's PDF viewer)**
 
 4. **If everything is OK, click the wheel on the Reviewers list on the right and add your GithubID.** With this action, you are giving the good-to-go to the Bot to call the reviewer to check the EAR. **_Please notice that you are not the reviewer of the assembly, you are the reviewer of the process, the supervisor._**
 
