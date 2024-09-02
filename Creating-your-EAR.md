@@ -4,7 +4,7 @@
 
 ### Option A: With all the results finished, complete the YAML file and run the script to get the pdf
 
-If you have the required results, you can complete the YAML file (take a look at [EAR_basic_template.yaml](https://github.com/ERGA-consortium/EARs/blob/main/EAR_basic_template.yaml) and [mEleMax1.2_EAR.yaml](example/mEleMax1.2_EAR.yaml) files) and run the `make_EAR.py` script. We recommend installing the provided conda environment to handle the program's requirements easily.
+If you have the required results, you can complete the YAML file (take a look at [EAR_basic_template.yaml](https://github.com/ERGA-consortium/EARs/blob/main/EAR_basic_template.yaml) and [mEleMax1_example.yaml](example/mEleMax1_example.yaml) files) and run the `make_EAR.py` script. We recommend installing the provided conda environment to handle the program's requirements easily.
 
 ```bash
 # Clone this repository to obtain all the required files
