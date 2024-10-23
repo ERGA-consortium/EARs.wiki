@@ -35,10 +35,10 @@ nohup snakemake --profile SUBMIT_CONFIG/slurm/ --config EAR=True &
 
 If you have all your results files in Galaxy, run the [built-in tool](https://usegalaxy.eu/?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Ferga_ear%2Fmake_ear%2F24.10.15%2Bgalaxy0&version=latest) to produce the EAR pdf.
 
-If you are not already using Galaxy to produce your genome assembly, you will need to [create a Galaxy account](https://usegalaxy.eu/login/start?redirect=None) and upload all the required results asked in the [built-in tool](https://usegalaxy.eu/?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Ferga_ear%2Fmake_ear%2F24.10.15%2Bgalaxy0&version=latest) to produce the EAR pdf.
+If you are not already using Galaxy, you will need to [create a Galaxy account](https://usegalaxy.eu/login/start?redirect=None) and upload all the required results asked in the [built-in tool](https://usegalaxy.eu/?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Ferga_ear%2Fmake_ear%2F24.10.15%2Bgalaxy0&version=latest) to produce the EAR pdf.
 
 <br />
 
 ### Option D: Produce all the results on Galaxy and get the pdf
 
-If you are not already using Galaxy to produce your genome assembly, you will need to [create a Galaxy account](https://usegalaxy.eu/login/start?redirect=None) (with enough space, you can [request the necessary quota for your project](https://docs.google.com/forms/d/e/1FAIpQLSf9w2MOS6KOlu9XdhRSDqWnCDkzoVBqHJ3zH_My4p8D8ZgkIQ/viewform)) and upload your final pre and post curation assemblies and WGS accurate reads for Kmer database creation to run the [Galaxy ERGA Assembly Review (EAR) Analysis + Report workflow](). This workflow will run genoscope, gfastats, busco and merqury. Other results (blobplot and pretext PNGs, pretext file link) must be provided.
+If you are not already using Galaxy, you will need to [create a Galaxy account](https://usegalaxy.eu/login/start?redirect=None) (with enough space, you can [request the necessary quota for your project](https://docs.google.com/forms/d/e/1FAIpQLSf9w2MOS6KOlu9XdhRSDqWnCDkzoVBqHJ3zH_My4p8D8ZgkIQ/viewform)) and upload your final pre and post curation assemblies and WGS accurate reads for Kmer database creation to run the [Galaxy ERGA Assembly Review (EAR) Analysis + Report workflow](). This workflow will run genoscope, gfastats, busco and merqury. Other results (blobplot and pretext PNGs, pretext file link) must be provided.
