@@ -18,11 +18,11 @@
 
 In addition to what is explained in the [example structure of the EAR](https://github.com/ERGA-consortium/EARs/wiki/Structure-of-the-EAR-pdf), here you can find other details:
 
-**Tags:** Check that a valid tag is being displayed. At the moment, the Tags field only displays the particular ERGA project to which the species belongs. Valid Tags are ERGA-BGE, ERGA-Pilot and ERGA-Satellite.
+**Tags:** Check that a valid tag is being displayed. At the moment, the Tags field only displays the particular ERGA project to which the species belongs. Valid Tags are ERGA-BGE, ERGA-Pilot and ERGA-Community.
 
-**Species table:** ToLID and Species name are manually provided. Class and Order are retrieved from GoaT (notice that sometimes only some of the data will be available on the site).
+**Species table:** ToLID and Species name are manually provided. Class and Order are retrieved from GoaT (notice that sometimes only some of the data will be available on the site). Taxonomy ID is retrieved from NCBI.
 
-**Traits table:** Summarises observed and expected data. Deviations should raise warnings in the section below.
+**Traits table:** Summarises observed (from the assembly and the sample) and expected (from Genomescope, GoaT) data. Deviations should raise warnings in the section below.
 
 **Summary section:** The EBP metric is calculated as floor(log10(Contig N50)).floor(log10(Scaffold N50)).QV(floor(QV)) on each haplotype of the curated assembly. The reviewer will check if the N50 score corresponds to C when the case is required. The warnings are designed to bring the attention of the reviewer to that specific point. The reviewer should quickly double-check the warning in the corresponding section from which it is coming.
 
@@ -43,13 +43,13 @@ The  following warnings will be automatically flagged for each haplotype:
 
 All the curation notes are manually provided. They should provide insight to help understand the assembly process.
 
- **Quality metrics table:** The values are obtained from gfastats, Merqury and BUSCO. The epigraph below the table shows the BUSCO version and lineage used for all the assemblies. A warning will be printed if there are inconsistencies across versions or lineages.
+**Quality metrics table:** The values are obtained from gfastats, Merqury and BUSCO. The epigraph below the table shows the BUSCO version, lineage and method used for all the assemblies. A warning will be printed if there are inconsistencies across versions or lineages.
  
-**HiC contact maps section:** Shows PNG snapshots of the post-curation assembly and provides a link to .pretext and/or .mcool files to properly load the map and swiftly check for issues. Important: HiC maps must be analysed by opening the .pretext/.mcool file through the link available in the PDF and walking the diagonal to spot issues (unfortunately, the hyperlink is not accessible from within GitHub's PDF viewer, so you must download it). Please check the [Rapid Curation guide](https://gitlab.com/wtsi-grit/rapid-curation/-/blob/main/Interpreting_HiC_Maps_guide.pdf?ref_type=heads) if you need to refresh the interpretation of HiC contact maps.
+**HiC contact maps section:** Shows PNG snapshots of the post-curation assembly and provides a link to .pretext (and .mcool if provided) files to properly load the map and swiftly check for issues. Important: HiC maps must be analysed by opening the .pretext/.mcool file through the link available in the PDF and walking the diagonal to spot issues (unfortunately, the hyperlink is not accessible from within GitHub's PDF viewer, so you must download it). Please check the [Rapid Curation guide](https://gitlab.com/wtsi-grit/rapid-curation/-/blob/main/Interpreting_HiC_Maps_guide.pdf?ref_type=heads) if you need to refresh the interpretation of HiC contact maps.
 
 **Kmer spectra section:** Merqury Kmer plots are not automatically analysed. The reviewer should check them for signs of issues.
  
-**Contamination screening:** Blob plots are not automatically analysed to raise flags. The reviewer should check them for signs of issues, also taking into consideration the curation notes.
+**Contamination screening:** Blob plots are not automatically analysed to raise flags. The reviewer should check them for signs of issues, also taking into consideration the curation notes. If contamination is showing in the plot, it is expected a comment about it in the curation notes section.
 
 **Data coverage table:** As of today, warning flags were not added for sequencing coverage. BGE-recommended sequencing recipes are HiFi 25x, HiC 50x, and ONT&Illumina 60&60x. Ultimately, it is the obtained quality of the assembly that determines if the sequencing is deep enough.
 
