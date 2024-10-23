@@ -33,7 +33,7 @@ nohup snakemake --profile SUBMIT_CONFIG/slurm/ --config EAR=True &
 
 ### Option C: With all the results finished, add the required files on the Galaxy built-in tool to get the pdf
 
-If you have all your files in Galaxy, run the [built-in tool](https://usegalaxy.eu/?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Ferga_ear%2Fmake_ear%2F24.10.15%2Bgalaxy0&version=latest) to produce the EAR pdf.
+If you have all your results files in Galaxy, run the [built-in tool](https://usegalaxy.eu/?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Ferga_ear%2Fmake_ear%2F24.10.15%2Bgalaxy0&version=latest) to produce the EAR pdf.
 
 If you are not already using Galaxy to produce your genome assembly, you will need to [create a Galaxy account](https://usegalaxy.eu/login/start?redirect=None) and upload all the required results asked in the [built-in tool](https://usegalaxy.eu/?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fbgruening%2Ferga_ear%2Fmake_ear%2F24.10.15%2Bgalaxy0&version=latest) to produce the EAR pdf.
 
