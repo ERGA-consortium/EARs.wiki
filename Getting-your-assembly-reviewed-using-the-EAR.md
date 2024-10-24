@@ -38,16 +38,14 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_04_a.png)
 <br />
 
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_04_b.png)
+<br />
+
 **Commit** the changes to a **new branch** specific to this species EAR (e.g., myToLID_EAR_branch. See example below).
 
 **Important!** If you want to submit more than one species, you must have one branch per each.
 
-
-![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_04_b.png)
-<br />
-
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_04_c.png)
-<br />
 
 <br />
 <br />
@@ -58,7 +56,6 @@ Create a **Pull Request from** `repo: YOUR_ID/EARs | branch: myToLID_EAR_branch`
 A template should appear in the **Pull Request description** for you to **complete all the fields** (valid projects are ERGA-BGE, ERGA-Pilot and ERGA-Satellite).
 
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_05.png)
-<br />
 
 <br />
 <br />
