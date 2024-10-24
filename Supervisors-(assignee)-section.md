@@ -39,7 +39,7 @@ If something is not right regarding those aspects, reply what is wrong so the Re
 Thanks @{Reviewer_GithubID} for the review.
 I will add a new reviewed species for you to the table when @{Assignee_GithubID} merges the PR ;)
 
-Congrats on the assembly@{Researcher_GithubID}!
+Congrats on the assembly @{Researcher_GithubID}!
 Please make sure that the fasta file to upload to ENA is generated based on the final reviewed version of the assembly. 
 
 After @{Assignee_GithubID} confirmation, you can start with the assembly submission to save time.
