@@ -1,4 +1,4 @@
-### Your task as an Assignee is to supervise the reviewing process, controlling that the steps are taken in the established way and providing moderation or giving a second opinion if needed.
+### Your task as the PR Assignee is to supervise the reviewing process, controlling that the steps are taken in the established way and providing moderation or giving a second opinion if needed.
 
 The following is the order of events that should happen during the process:
 
