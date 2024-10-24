@@ -15,4 +15,4 @@
 - [Getting your assembly reviewed](https://github.com/ERGA-consortium/EARs/wiki/Getting-your-assembly-reviewed-using-the-EAR)
   - [Outcome](https://github.com/ERGA-consortium/EARs/wiki/Getting-your-assembly-reviewed-using-the-EAR#outcome)
 - [For Reviewers](https://github.com/ERGA-consortium/EARs/wiki/Reviewers-section)
-- [For Supervisors](https://github.com/ERGA-consortium/EARs/wiki/Assignees-section)
+- [For Supervisors](https://github.com/ERGA-consortium/EARs/wiki/Supervisors-(assignee)-section)
