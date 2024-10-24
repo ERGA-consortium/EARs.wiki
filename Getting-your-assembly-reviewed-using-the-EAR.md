@@ -8,10 +8,13 @@
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_01_a.png)
 <br />
 
+---
+
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_01_b.png)
 
 <br />
 <br />
+
 ---
 
 ### 2.
@@ -20,10 +23,13 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_02_a.png)
 <br />
 
+---
+
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_02_b.png)
 
 <br />
 <br />
+
 ---
 
 ### 3.
@@ -33,6 +39,7 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 
 <br />
 <br />
+
 ---
 
 ### 4.
@@ -41,8 +48,12 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_04_a.png)
 <br />
 
+---
+
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_04_b.png)
 <br />
+
+---
 
 **Commit** the changes to a **new branch** specific to this species EAR (e.g., myToLID_EAR_branch. See example below).
 
@@ -52,6 +63,7 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 
 <br />
 <br />
+
 ---
 
 ### 5.
@@ -63,6 +75,7 @@ A template should appear in the **Pull Request description** for you to **comple
 
 <br />
 <br />
+
 ---
 
 ### 6.
