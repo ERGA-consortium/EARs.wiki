@@ -1,4 +1,4 @@
-### Your task as an Assignee is to supervise the reviewing process, controlling that the steps are taken in the established way and providing moderation or giving a seconf opinion if needed.
+### Your task as an Assignee is to supervise the reviewing process, controlling that the steps are taken in the established way and providing moderation or giving a second opinion if needed.
 
 The following is the order of events that should happen during the process:
 
@@ -12,7 +12,7 @@ I added the corresponding tag to the PR and will contact a supervisor and a revi
 ```
 ```
 Hi @{Assignee_GithubID}, do you agree to supervise this assembly?
-Please reply to this message only with OK to give acknowledge.
+Please reply to this message only with OK to give acknowledgement.
 ```
 
 If the EAR-bot detects any error in the PR before calling the Supervisor, it will flag the PR and ask the Researcher for a fix. The Pull Requests that are Error-flagged will be monitored and handled by the repo admin.
@@ -26,7 +26,7 @@ Your first task is to quickly double-check that the Pull Request looks correct:
 - **check that there is only one file that the PR is trying to merge (one species per PR is the rule for being able to isolate one species/EAR per PR), and that the merge is to** `ERGA-consortium:main`
 - **check that the PDF looks OK and that the link for the contact map file is reachable (you need to download the PDF for that, the link can't be accessed with GitHub's PDF viewer)**
 
-If everything looks ok, reply the bot comment with a simple "ok". This is the confirmation action that the EAR-bot is waiting to continue with the process.
+If everything looks ok, reply to the bot comment with a simple "ok". This is the confirmation action that the EAR-bot is waiting to continue with the process.
 
 If something is not right regarding those aspects, reply what is wrong so the Researcher can fix it. Anything else than "Ok" will trigger an Error-flag by the bot. And the process will be stalled until you reply "Ok".
 
@@ -42,17 +42,15 @@ I will add a new reviewed species for you to the table when @{Assignee_GithubID}
 Congrats on the assembly@{Researcher_GithubID}!
 Please make sure that the fasta file to upload to ENA is generated based on the final reviewed version of the assembly. 
 
-After @{Assignee_GithubID} confirmation, you can start with the assembly submission to save time, but the PR will be merged only when the final version of the EAR pdf is available.
+After @{Assignee_GithubID} confirmation, you can start with the assembly submission to save time.
+The PR will be merged only when the final version of the EAR pdf is available.
 ```
 
-6. You (the **Assignee**) will receive a notification to go to the Pull Request because the Bot mentioned your GithubID. At that moment, you will **check that everything is OK in the process and will also approve by leaving a final message like**:
-```
-Congrats on the assembly @{Researcher_GithubID}!
-You are good to go to [upload the assembly to ENA](https://github.com/ERGA-consortium/ERGA-submission).
-Thanks all, merging now.
-```
+6. You (the **Supervisor**) will receive a notification to go to the Pull Request because the bot mentioned your GithubID. At that moment, you will **check that everything is OK in the process (same checks from the beginning again)** and leave a final message.
 
-7. After leaving the final message and having two approvals (the one from the reviewr and yours), **merge the PR to end the reviewing process.**
+It may happen that you will interact a little more during the process, not only at the beginning and the end. It is expected that throughout the review you will have a quick look at the pretext maps to help the reviewer or give a confirmation about some comments.
+
+7. After leaving the final message, having the reviewer's approval, and everything else in order, **merge the PR to end the reviewing process.**
 
 
-**_Please remind that you are the responsable for the reviewing process of this species. Both the **researcher** and the reviewer will contact you (by dropping a message in the PR) for any issue._** Be kind and remember that, like in every other working space, we follow the [ERGA Code of Conduct](https://www.erga-biodiversity.eu/_files/ugd/e31d74_5ce6c6aba0314a1da8f6d1cb17a078a7.pdf?index=true) during the reviewing process.
+**_Please remember that you are responsible for the reviewing process of this species. Both the **researcher** and the reviewer will contact you (by dropping a message in the PR) for any issue._** Be kind and remember that, like in every other working space, we follow the [ERGA Code of Conduct](https://www.erga-biodiversity.eu/_files/ugd/e31d74_5ce6c6aba0314a1da8f6d1cb17a078a7.pdf?index=true) during the reviewing process.
