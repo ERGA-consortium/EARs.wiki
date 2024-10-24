@@ -15,7 +15,7 @@ Hi @{Assignee_GithubID}, do you agree to supervise this assembly?
 Please reply to this message only with OK to give acknowledgement.
 ```
 
-If the EAR-bot detects any error in the PR before calling the Supervisor, it will flag the PR and ask the Researcher for a fix. The Pull Requests that are Error-flagged will be monitored and handled by the repo admin.
+If the EAR-bot detects any error in the PR before calling the Supervisor, it will flag the PR and ask the Researcher for a fix. The Pull Requests that are Error-flagged at this point will be monitored and handled by the repo admin.
 
 
 3. If all checks are passed, you (the **Supervisor**) will receive a notification to go to the Pull Request (PR) because the Bot mentioned your GithubID.
