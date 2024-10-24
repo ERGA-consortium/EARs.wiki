@@ -37,7 +37,7 @@ If something is not right regarding those aspects, reply what is wrong so the Re
 5. The **EAR-bot** will call a reviewer to start the reviewing process. If all goes OK during the review, you will be called again to merge the PR when the review is over. The message from the Bot should be:
 ```
 Thanks @{Reviewer_GithubID} for the review.
-I will add a new reviewed species for you to the table when @{Assignee_GithubID} approves and merges the PR ;)
+I will add a new reviewed species for you to the table when @{Assignee_GithubID} merges the PR ;)
 
 Congrats on the assembly@{Researcher_GithubID}!
 Please make sure that the fasta file to upload to ENA is generated based on the final reviewed version of the assembly. 
@@ -49,6 +49,7 @@ The PR will be merged only when the final version of the EAR pdf is available.
 6. You (the **Supervisor**) will receive a notification to go to the Pull Request because the bot mentioned your GithubID. At that moment, you will **check that everything is OK in the process (same checks from the beginning again)** and leave a final message.
 
 It may happen that you will interact a little more during the process, not only at the beginning and the end. It is expected that throughout the review you will have a quick look at the pretext maps to help the reviewer or give a confirmation about some comments.
+
 
 7. After leaving the final message, having the reviewer's approval, and everything else in order, **merge the PR to end the reviewing process.**
 
