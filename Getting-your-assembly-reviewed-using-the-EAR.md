@@ -43,7 +43,7 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 ---
 
 ### 4.
-**Upload** the folders with the EAR pdf **into** the **_Assembly_Reports_** folder of `YOUR_ID/EARs` repo (the result will be, e.g., _Assembly_Reports/Caretta_caretta/rCarCar2/rCarCar2_EAR.pdf_).
+**Upload** the folders with the EAR pdf **into** the **_Assembly_Reports_** folder of `YOUR_ID/EARs` repo (the resulting file will be inside the Assembly_Reports folder, e.g., _Assembly_Reports/Caretta_caretta/rCarCar2/rCarCar2_EAR.pdf_).
 
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_04_a.png)
 <br />
@@ -69,7 +69,7 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 ### 5.
 Create a **Pull Request from** `repo: YOUR_ID/EARs | branch: myToLID_EAR_branch` **to** `repo: ERGA-consortium/EARs | branch: main`
 
-A template should appear in the **Pull Request description** for you to **complete all the fields** (valid projects are ERGA-BGE, ERGA-Pilot and ERGA-Satellite).
+A template should appear in the **Pull Request description** for you to **complete all the fields** (valid projects are ERGA-BGE, ERGA-Pilot and ERGA-Community).
 
 ![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_05.png)
 
