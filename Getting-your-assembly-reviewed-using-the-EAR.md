@@ -5,7 +5,10 @@
 ### 1.
 **Fork** the `ERGA-consortium/EARs` repo (only the main branch is necessary)
 
-<img src="misc/" width="60%"/>
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_01_a.png)
+<br />
+
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_01_b.png)
 
 <br />
 <br />
@@ -13,7 +16,10 @@
 ### 2.
 Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder 
 
-<img src="misc/" width="60%"/>
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_02_a.png)
+<br />
+
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_02_b.png)
 
 <br />
 <br />
@@ -21,7 +27,7 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 ### 3.
 **Prepare** a folder and subfolder with your species name and ToLID, respectively, to place your EAR pdf, i.e., _**Species_name/ToLID/ToLID_EAR.pdf**_
 
-<img src="misc/" width="60%"/>
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_03.png)
 
 <br />
 <br />
@@ -33,7 +39,14 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 
 **Important!** If you want to submit more than one species, you must have one branch per each.
 
-<img src="misc/" width="60%"/>
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_04_a.png)
+<br />
+
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_04_b.png)
+<br />
+
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_04_c.png)
+<br />
 
 <br />
 <br />
@@ -43,7 +56,8 @@ Create a **Pull Request from** `repo: YOUR_ID/EARs | branch: myToLID_EAR_branch`
 
 A template should appear in the **Pull Request description** for you to **complete all the fields** (valid projects are ERGA-BGE, ERGA-Pilot and ERGA-Satellite).
 
-<img src="misc/" width="60%"/>
+![](https://github.com/ERGA-consortium/EARs/blob/main/misc/wiki/starting_rev_05.png)
+<br />
 
 <br />
 <br />
