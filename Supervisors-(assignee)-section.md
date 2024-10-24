@@ -5,7 +5,7 @@ The following is the order of events that should happen during the process:
 1. After finishing the curation, a **Researcher** will produce the EAR pdf and open a Pull Request in the `ERGA-consortium/EARs` repo to get the assembly reviewed. The description (body) of the PR should have a message starting with "Assembly review request" and providing ToLID, Species, Project and Affiliation.
 
 
-2. When the PR is open, the **EAR-bot** will check the PR, add a tag based on the ERGA project and call a Supervisor (in the PR terminology, **assignee**). The messages should be:
+2. When the PR is open, the **EAR-bot** will check the PR, add a tag based on the ERGA project and call a **Supervisor** (in the PR terminology, **assignee**). The messages should be:
 ```
 Hi @{Researcher_GithubID}, thanks for sending the EAR of {Species}.
 I added the corresponding tag to the PR and will contact a supervisor and a reviewer ASAP.
