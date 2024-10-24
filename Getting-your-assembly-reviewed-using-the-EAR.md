@@ -12,6 +12,7 @@
 
 <br />
 <br />
+---
 
 ### 2.
 Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder 
@@ -23,6 +24,7 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 
 <br />
 <br />
+---
 
 ### 3.
 **Prepare** a folder and subfolder with your species name and ToLID, respectively, to place your EAR pdf, i.e., _**Species_name/ToLID/ToLID_EAR.pdf**_
@@ -31,6 +33,7 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 
 <br />
 <br />
+---
 
 ### 4.
 **Upload** the folders with the EAR pdf **into** the **_Assembly_Reports_** folder of `YOUR_ID/EARs` repo (the result will be, e.g., _Assembly_Reports/Caretta_caretta/rCarCar2/rCarCar2_EAR.pdf_).
@@ -49,6 +52,7 @@ Now on `YOUR_ID/EARs` repo, **enter** the _Assembly_Reports_ folder
 
 <br />
 <br />
+---
 
 ### 5.
 Create a **Pull Request from** `repo: YOUR_ID/EARs | branch: myToLID_EAR_branch` **to** `repo: ERGA-consortium/EARs | branch: main`
@@ -59,6 +63,7 @@ A template should appear in the **Pull Request description** for you to **comple
 
 <br />
 <br />
+---
 
 ### 6.
 **When the Pull Request is placed, the reviewing process starts. A reviewer will be assigned, and all the communications will happen inside the same Pull Request chat. Like in every other working space, we follow the [ERGA Code of Conduct](https://www.erga-biodiversity.eu/_files/ugd/e31d74_5ce6c6aba0314a1da8f6d1cb17a078a7.pdf?index=true) during the reviewing process.**
