@@ -53,5 +53,27 @@ It may happen that you will interact a little more during the process, not only 
 
 7. After leaving the final message, having the reviewer's approval, and everything else in order, **merge the PR to end the reviewing process.**
 
+<br />
+
+---
+**Issues:** The bot should identify issues and add the `ERROR!` red tag to the PR to increase awareness. If the supervisor was already assigned to that PR, the bot will call the supervisor to help handle the particular issue.
+
+Special case. If the Researcher closes prematurely the PR, the bot will add the `ERROR!` tag and call you:
+```
+Attention @{Supervisor}!
+The PR has been closed, but the reviewers will retain their busy status in case it is re-opened.
+If the PR is going to remain closed, please instruct me to clear the active tasks.
+```
+You should try to understand what's going on by asking the Researcher. If things can get sorted out and the Researcher re-opens the PR, then the bot will call you again:
+```
+Attention @{Supervisor}!
+The PR has been re-opened. Please check that everything looks OK.
+```
+Please take a look to see if everything looks right, and if so, remove the ERROR! tag.
+
+If you check with the Researcher and the PR is going to remain closed, you (the Supervisor) must write `@erga-ear-bot CLEAR` to get all the reviewers in that PR released from their duties and all the tags in the PR cleared.
+
+<br />
+
 
 **_Please remember that you are responsible for the reviewing process of this species. Both the **researcher** and the reviewer will contact you (by dropping a message in the PR) for any issue._** Be kind and remember that, like in every other working space, we follow the [ERGA Code of Conduct](https://www.erga-biodiversity.eu/_files/ugd/e31d74_5ce6c6aba0314a1da8f6d1cb17a078a7.pdf?index=true) during the reviewing process.
