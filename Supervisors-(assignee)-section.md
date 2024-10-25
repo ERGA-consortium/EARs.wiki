@@ -69,7 +69,7 @@ You should try to understand what's going on by asking the Researcher. If things
 Attention @{Supervisor}!
 The PR has been re-opened. Please check that everything looks OK.
 ```
-Please take a look to see if everything looks right, and if so, remove the ERROR! tag.
+Please take a look to see if everything looks right, and if so, remove the `ERROR!` tag.
 
 If you check with the Researcher and the PR is going to remain closed, you (the Supervisor) must write `@erga-ear-bot CLEAR` to get all the reviewers in that PR released from their duties and all the tags in the PR cleared.
 
