@@ -21,9 +21,10 @@ If the EAR-bot detects any error in the PR before calling the Supervisor, it wil
 3. If all checks are passed, you (the **Supervisor**) will receive a notification to go to the Pull Request (PR) because the Bot mentioned your GithubID.
 Your first task is to quickly double-check that the Pull Request looks correct:
 - **check that the project tag was added**
+- **check that the PR comes from a separate branch (not the main branch), the submitters are asked to call this something like `mHomSap1-EAR`**
 - **check that the Assembly review request description looks ok (the four fields are correctly completed)**
 - **check that the folder structure looks ok: click the files changed tab to see the path. It should be** `Assembly_Reports/{Species_name}/{ToLID}/{ToLID}_EAR.pdf`
-- **check that there is only one file that the PR is trying to merge (one species per PR is the rule for being able to isolate one species/EAR per PR), and that the merge is to** `ERGA-consortium:main`
+- **check that there is only one file that the PR is trying to merge (one species per PR is the rule for being able to isolate one species/EAR per PR), there are no conflicting commits, and that the merge is to** `ERGA-consortium:main`
 - **check that the PDF looks OK and that the link for the contact map file is reachable (you need to download the PDF for that, the link can't be accessed with GitHub's PDF viewer)**
 
 If everything looks ok, reply to the bot comment with a simple "ok". This is the confirmation action that the EAR-bot is waiting to continue with the process.
