@@ -90,3 +90,22 @@ A template should appear in the **Pull Request description** for you to **comple
 <br />
 
 :x: If the reviewer thinks something should be clarified, addressed or corrected, it will be requested through the communication channel opened during the Pull Request. Notice that, unless it is explicitly required, **another Pull Request should NOT be opened to update the PDF**. Any updates on the PDF should be done in the `repo: YOUR_ID/EARs | branch: myToLID_EAR_branch`, and they will be automatically translated to the current Pull Request.
+
+<br />
+
+### BGE contig-level assembly
+
+For the BGE project, if the data are not good enough to produce a high-quality chromosome-level assembly, you may submit an EAR for project-reporting purposes that will not be assessed by reviewers.
+
+In this case, proceed as follows. For example, if you only achieved a contig-level assembly:
+
+- Complete the SAMPLE INFORMATION, SEQUENCING DATA, and GENOME PROFILING DATA sections as usual (you may remove the Smudgeplot section if it was not used).
+- ASSEMBLY DATA section:
+  - Pre-curation results (gfastats, BUSCO, and Merqury) should be based on the contig-level assembly.
+  - Post-curation should contain the same contig-level assembly results (gfastats, BUSCO, and Merqury). You may leave the `hic_FullMap_png` and `hic_FullMap_link` fields empty.
+  - It is advisable to run decontamination tools (FCS-GX, BlobTools) to provide additional context. If a BlobPlot was produced, add the path to `blobplot_cont_png`, otherwise, leave it empty.
+- In the METHODS DATA section, complete the Assembly subsection as far as you reached. You may remove the Curation subsection if there is nothing to report.
+- Complete the CURATION NOTES with the information that you have.
+
+Submitting the EAR to the Github repo
+**IMPORTANT:** When opening a PR, do not use the template fields (ToLID, Species, Project, Affiliation). Instead, leave the body empty or just add an explanation of this particular case in a couple of sentences. This will prevent the bot from picking up the PR in the usual way, and the case will be handled by a supervisor.
