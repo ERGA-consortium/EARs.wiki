@@ -107,5 +107,4 @@ In this case, proceed as follows. For example, if you only achieved a contig-lev
 - In the METHODS DATA section, complete the Assembly subsection as far as you reached. You may remove the Curation subsection if there is nothing to report.
 - Complete the CURATION NOTES with the information that you have.
 
-Submitting the EAR to the Github repo
-**IMPORTANT:** When opening a PR, do not use the template fields (ToLID, Species, Project, Affiliation). Instead, leave the body empty or just add an explanation of this particular case in a couple of sentences. This will prevent the bot from picking up the PR in the usual way, and the case will be handled by a supervisor.
+:warning: **IMPORTANT when submitting this contig-level EAR to the Github repo:** When opening a PR, **do not use the template fields** (ToLID, Species, Project, Affiliation). Instead, **leave the body empty** or just add an explanation of this particular case in a couple of sentences. This will prevent the bot from picking up the PR in the usual way, and the case will be handled by a supervisor.
