@@ -1,3 +1,5 @@
+> 📦 *This page is part of the **[Legacy](https://github.com/ERGA-consortium/EARs/wiki/Legacy)** wiki and is kept for reference.*
+
 ### As the European branch of the EBP project, ERGA is aligned with its genome assembly standards.
 
 Briefly, the following metrics and criteria are to be considered in particular:

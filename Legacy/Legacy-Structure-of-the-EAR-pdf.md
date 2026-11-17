@@ -1,3 +1,5 @@
+> 📦 *This page is part of the **[Legacy](https://github.com/ERGA-consortium/EARs/wiki/Legacy)** wiki and is kept for reference.*
+
 **Here, exemplified in an extremely fabricated way to show every possible alert, all the sections of the PDF report for a HiC-phased genome assembly counting two (pseudo)haplotypes are shown in detail.**
 
 <br />

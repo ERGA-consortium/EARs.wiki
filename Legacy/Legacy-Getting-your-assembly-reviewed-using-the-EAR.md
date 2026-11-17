@@ -1,3 +1,5 @@
+> 📦 *This page is part of the **[Legacy](https://github.com/ERGA-consortium/EARs/wiki/Legacy)** wiki and is kept for reference.*
+
 ### Once you have your EAR, to request a formal review of your species' assembly, follow the procedure detailed below:
 
 <br />

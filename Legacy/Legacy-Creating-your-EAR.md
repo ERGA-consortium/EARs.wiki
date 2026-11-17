@@ -1,3 +1,5 @@
+> 📦 *This page is part of the **[Legacy](https://github.com/ERGA-consortium/EARs/wiki/Legacy)** wiki and is kept for reference.*
+
 **We provide different options to produce the EAR:**
 
 <br />

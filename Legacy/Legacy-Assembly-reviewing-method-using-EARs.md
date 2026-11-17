@@ -1,3 +1,5 @@
+> 📦 *This page is part of the **[Legacy](https://github.com/ERGA-consortium/EARs/wiki/Legacy)** wiki and is kept for reference.*
+
 ### Quick overview:
 
 **Using the quality control results of 1) the final step of the assembly pipeline, 2) the curation process, and 3) the final curated assembly, the ERGA Assembly Report pdf can be generated.**

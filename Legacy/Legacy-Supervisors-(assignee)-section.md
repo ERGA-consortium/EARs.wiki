@@ -1,3 +1,5 @@
+> 📦 *This page is part of the **[Legacy](https://github.com/ERGA-consortium/EARs/wiki/Legacy)** wiki and is kept for reference.*
+
 ### Your task as the PR Assignee is to supervise the reviewing process, controlling that the steps are taken in the established way and providing moderation or giving a second opinion if needed.
 
 The following is the order of events that should happen during the process:

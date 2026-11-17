@@ -1,3 +1,5 @@
+> 📦 *This page is part of the **[Legacy](https://github.com/ERGA-consortium/EARs/wiki/Legacy)** wiki and is kept for reference.*
+
 ### Important aspects to keep in mind:
 
 - **Your task as a reviewer is to evaluate the assembly using _mainly_ the information available in the EAR.**
@@ -16,7 +18,7 @@
 
 ### Going through the EAR
 
-In addition to what is explained in the [example structure of the EAR](https://github.com/ERGA-consortium/EARs/wiki/Structure-of-the-EAR-pdf), here you can find other details:
+In addition to what is explained in the [example structure of the EAR](https://github.com/ERGA-consortium/EARs/wiki/Legacy-Structure-of-the-EAR-pdf), here you can find other details:
 
 **Tags:** Check that a valid tag is being displayed. At the moment, the Tags field only displays the particular ERGA project to which the species belongs. Valid Tags are ERGA-BGE, ERGA-Pilot and ERGA-Community.
 
