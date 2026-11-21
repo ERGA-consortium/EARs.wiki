@@ -1,15 +1,10 @@
 ### Quick overview:
 
-**Using the assembly and curation info, and the final curated assembly metrics and analysis, the ERGA Assembly Report pdf can be generated.**
-
-![](https://github.com/ERGA-consortium/EARs/blob/main/misc/generating_EAR.png)
+**- Using the assembly and curation info, and the final curated assembly metrics and analysis, the ERGA Assembly Report pdf can be generated.**
 
 <br />
-<br />
 
-**The pdf must be uploaded to the ERGA GitHub repo via a Pull Request to start the review process.**
-
-![](https://github.com/ERGA-consortium/EARs/blob/main/misc/reviewing_workflow.png)
+**- The pdf must be uploaded to the ERGA GitHub repo via a Pull Request to start the review process.**
 
 <br />
 
