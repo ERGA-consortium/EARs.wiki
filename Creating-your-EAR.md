@@ -24,7 +24,7 @@ If you have the required results, complete the YAML file (take a look at [EAR_ba
 
 ```bash
 # Clone this repository to obtain all the required files
-git clone https://github.com/ERGA-consortium/EARs.git
+git clone --depth=1 --branch=main https://github.com/ERGA-consortium/EARs.git
 
 # Create and activate the EAR environment to run the script
 conda env create -f EARs/scripts/EAR_env.yml
